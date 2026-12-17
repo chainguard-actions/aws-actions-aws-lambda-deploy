@@ -1,6 +1,16 @@
 {
   "owner": "aws-actions",
   "repo": "aws-lambda-deploy",
-  "version": "",
-  "url": "https://github.com/aws-actions/aws-lambda-deploy"
+  "version": "v1.2.0",
+  "commit_sha": "7e433b7373c0aa43cf2ca1bd32b3f670e60c5759",
+  "url": "https://github.com/aws-actions/aws-lambda-deploy",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/aws-actions/aws-lambda-deploy/v1.2.0/sha256-6e5dbeb51d9dd1ebe7ee4fed6a5dad1cbdb5092a2d75046c8156cc67e0b58a8e.tar.gz",
+    "sha256": "6e5dbeb51d9dd1ebe7ee4fed6a5dad1cbdb5092a2d75046c8156cc67e0b58a8e",
+    "size_bytes": 720091
+  }
 }
